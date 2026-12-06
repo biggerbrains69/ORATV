@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ORATV</title>
+<meta name="description" content="ORATV — a TV home screen for your apps, movies, shows, music and photos.">
+<meta name="theme-color" content="#070B24">
+<meta name="color-scheme" content="dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="lexend.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="wall" class="wall" aria-hidden="true"></div>
+<div id="ambient" aria-hidden="true"></div>
+
+<div id="main">
+  <header id="topbar"></header>
+  <main id="screens"></main>
+</div>
+
+<button id="mini" type="button" hidden aria-label="Now playing"></button>
+<div id="layers"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<div id="boot" aria-hidden="true">
+  <div class="boot-word"><span>O</span><span>R</span><span>A</span><span class="tv">T</span><span class="tv">V</span></div>
+</div>
+
+<noscript><p style="color:#FFF3DC;font:20px sans-serif;padding:40px">ORATV needs JavaScript turned on.</p></noscript>
+
+<script src="ora-core.js"></script>
+<script src="ora-fx.js"></script>
+<script src="ora-media.js"></script>
+<script src="ora-ui.js"></script>
+<script src="ora-main.js"></script>
+</body>
+</html>
